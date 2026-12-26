@@ -21,4 +21,4 @@ NovaCup公式サイトのGitHub Pages向け初期リニューアル版です。
 - フォントはGoogle Fontsを使用しています。外部フォントを使わない場合はCSSのfont-familyを変更してください。
 
 ## ブランド
-FUTURISTIC ESPORTS / Black × Purple × Cyan
+FUTURISTIC ESPORTS / Black × Blue × Cyan
