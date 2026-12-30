@@ -63,13 +63,33 @@
 
     <section class="section rank-section" id="rank">
       <div class="section-label"><span>03</span> RANK SYSTEM</div>
-      <div class="section-heading"><div><p class="section-kicker">BALANCED COMPETITION</p><h2>RANK <span>SYSTEM.</span></h2></div><p>NovaCup独自のランクポイント制で<br>チームバランスを考慮します。</p></div>
-      <div class="rank-table-wrap"><table><thead><tr><th>DIVISION</th><th>ELIGIBILITY</th><th>POINT SYSTEM</th></tr></thead><tbody>
-        <tr><td><strong>GENERAL MATCH</strong><small>STANDARD DIVISION</small></td><td>IRON 1 — PLATINUM 3</td><td><span class="pill">APPLIED</span></td></tr>
-        <tr><td><strong>CHALLENGERS MATCH</strong><small>COMPETITIVE DIVISION</small></td><td>IRON 1 — DIAMOND 3</td><td><span class="pill">APPLIED</span></td></tr>
-        <tr><td><strong>ADVANCE / COLLAB</strong><small>SPECIAL DIVISION</small></td><td>EVENT DEPENDENT</td><td><span class="pill pill-muted">NOT APPLIED</span></td></tr>
-      </tbody></table></div>
-      <p class="note">※ ランクポイントの具体的な配点・チーム合計条件は、最新ルールの確定後に掲載します。参加条件は各大会の募集要項を必ずご確認ください。</p>
+      <div class="section-heading"><div><p class="section-kicker">BALANCED COMPETITION</p><h2>RANK <span>SYSTEM.</span></h2></div><p>参加するDiv.を選択して、各ランクに設定された<br>ポイントを確認できます。</p></div>
+      <div class="rank-tabs" role="tablist" aria-label="ランクポイント部門">
+        <button class="rank-tab active" type="button" role="tab" id="tab-general" aria-selected="true" aria-controls="panel-general" data-rank-tab="general">GENERAL</button>
+        <button class="rank-tab" type="button" role="tab" id="tab-challenge" aria-selected="false" aria-controls="panel-challenge" data-rank-tab="challenge">CHALLENGE</button>
+        <button class="rank-tab" type="button" role="tab" id="tab-advance" aria-selected="false" aria-controls="panel-advance" data-rank-tab="advance">ADVANCE / COLLAB</button>
+      </div>
+      <div class="rank-panel active" id="panel-general" role="tabpanel" aria-labelledby="tab-general" data-rank-panel="general">
+        <div class="rank-panel-heading"><div><span class="rank-panel-index">DIVISION 01</span><h3>GENERAL <em>MATCH</em></h3></div><span class="rank-panel-caption">RANK POINT TABLE</span></div>
+        <div class="point-grid">
+          <div class="point-card"><span>IRON 1 / 2</span><strong>1<small>PT</small></strong></div><div class="point-card"><span>IRON 3 / BRONZE 1</span><strong>2<small>PT</small></strong></div><div class="point-card"><span>BRONZE 2 / 3</span><strong>3<small>PT</small></strong></div>
+          <div class="point-card"><span>SILVER 1 / 2</span><strong>5<small>PT</small></strong></div><div class="point-card"><span>SILVER 3</span><strong>6<small>PT</small></strong></div><div class="point-card"><span>GOLD 1 / 2</span><strong>8<small>PT</small></strong></div>
+          <div class="point-card"><span>GOLD 3</span><strong>10<small>PT</small></strong></div><div class="point-card"><span>PLATINUM 1 / 2</span><strong>12<small>PT</small></strong></div><div class="point-card"><span>PLATINUM 3</span><strong>13<small>PT</small></strong></div>
+        </div><p class="note">※ 各プレイヤーの現在のランクに応じてポイントを適用します。</p>
+      </div>
+      <div class="rank-panel" id="panel-challenge" role="tabpanel" aria-labelledby="tab-challenge" data-rank-panel="challenge" hidden>
+        <div class="rank-panel-heading"><div><span class="rank-panel-index">DIVISION 02</span><h3>CHALLENGE <em>MATCH</em></h3></div><span class="rank-panel-caption">RANK POINT TABLE</span></div>
+        <div class="point-grid">
+          <div class="point-card"><span>IRON 1 / 2 / 3</span><strong>2<small>PT</small></strong></div><div class="point-card"><span>BRONZE 1 / 2</span><strong>3<small>PT</small></strong></div><div class="point-card"><span>BRONZE 3 / SILVER 1</span><strong>4<small>PT</small></strong></div>
+          <div class="point-card"><span>SILVER 2 / 3</span><strong>6<small>PT</small></strong></div><div class="point-card"><span>GOLD 1 / 2 / 3</span><strong>7<small>PT</small></strong></div><div class="point-card"><span>PLATINUM 1 / 2 / 3</span><strong>15<small>PT</small></strong></div>
+          <div class="point-card"><span>DIAMOND 1 / 2 / 3</span><strong>17<small>PT</small></strong></div>
+        </div><p class="note">※ 各プレイヤーの現在のランクに応じてポイントを適用します。</p>
+      </div>
+      <div class="rank-panel" id="panel-advance" role="tabpanel" aria-labelledby="tab-advance" data-rank-panel="advance" hidden>
+        <div class="rank-panel-heading"><div><span class="rank-panel-index">DIVISION 03</span><h3>ADVANCE <em>/ COLLABORATION</em></h3></div><span class="rank-panel-caption">RANK POINT TABLE</span></div>
+        <div class="advance-point"><div><span class="advance-label">ALL RANKS</span><h4>NOT RANK POINT</h4><p>ランクポイント制度の対象外となる特別部門です。</p></div><strong>0<small>PT</small></strong></div>
+        <p class="note">※ ADVANCE / COLLABORATIONでは、すべてのランクを0ptとして扱います。</p>
+      </div>
     </section>
 
     <section class="section history-section" id="history">
